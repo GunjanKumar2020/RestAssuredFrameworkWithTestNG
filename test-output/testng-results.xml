@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="13" passed="10" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T23:25:49 IST" name="API FW" finished-at="2025-09-04T23:26:12 IST" duration-ms="23159">
+    <groups>
+    </groups>
+    <test started-at="2025-09-04T23:25:49 IST" name="CRUD Operation" finished-at="2025-09-04T23:26:12 IST" duration-ms="23159">
+      <class name="api.test.GetUserTest">
+        <test-method signature="ValidateGetUserAPI()[pri:2, instance:api.test.GetUserTest@3899782c]" started-at="2025-09-04T23:25:55 IST" name="ValidateGetUserAPI" finished-at="2025-09-04T23:25:57 IST" duration-ms="1263" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [200] but found [404]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [200] but found [404]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1431)
+at org.testng.Assert.assertEquals(Assert.java:1395)
+at org.testng.Assert.assertEquals(Assert.java:1441)
+at api.test.GetUserTest.ValidateGetUserAPI(GetUserTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateGetUserAPI -->
+      </class> <!-- api.test.GetUserTest -->
+      <class name="api.test.DataDrivenTest">
+        <test-method signature="validateCreateUserByDDT(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:02 IST" name="validateCreateUserByDDT" data-provider="APIUserTestData" finished-at="2025-09-04T23:26:04 IST" duration-ms="1170" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1001]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[johny]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[weak]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[john.w@yahoo.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[Test@12345]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[7823982309]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCreateUserByDDT -->
+        <test-method signature="validateCreateUserByDDT(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:04 IST" name="validateCreateUserByDDT" data-provider="APIUserTestData" finished-at="2025-09-04T23:26:05 IST" duration-ms="1168" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1002]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Melly]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[mila]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[sen]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[mil.s@hoymail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[mela23@23456]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[992312908]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCreateUserByDDT -->
+        <test-method signature="validateCreateUserByDDT(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:05 IST" name="validateCreateUserByDDT" data-provider="APIUserTestData" finished-at="2025-09-04T23:26:06 IST" duration-ms="1205" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1003]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Kelly]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kelly]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[tina]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[nina.k@outlook.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[kelly1@123]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[8823450090]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCreateUserByDDT -->
+        <test-method signature="validateCreateUserByDDT(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:06 IST" name="validateCreateUserByDDT" data-provider="APIUserTestData" finished-at="2025-09-04T23:26:07 IST" duration-ms="1186" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1004]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[mayu]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[mayur]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Soni]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[mayu.s@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[mayu@2345]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[7231902930]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCreateUserByDDT -->
+        <test-method signature="validateDeleteUserByDDT(java.lang.String)[pri:2, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:08 IST" name="validateDeleteUserByDDT" data-provider="UserNames" finished-at="2025-09-04T23:26:09 IST" duration-ms="1213" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[johny]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDeleteUserByDDT -->
+        <test-method signature="validateDeleteUserByDDT(java.lang.String)[pri:2, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:09 IST" name="validateDeleteUserByDDT" data-provider="UserNames" finished-at="2025-09-04T23:26:10 IST" duration-ms="1150" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Melly]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [404] but found [200]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [404] but found [200]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1431)
+at org.testng.Assert.assertEquals(Assert.java:1395)
+at org.testng.Assert.assertEquals(Assert.java:1441)
+at api.test.DataDrivenTest.validateDeleteUserByDDT(DataDrivenTest.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDeleteUserByDDT -->
+        <test-method signature="validateDeleteUserByDDT(java.lang.String)[pri:2, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:10 IST" name="validateDeleteUserByDDT" data-provider="UserNames" finished-at="2025-09-04T23:26:11 IST" duration-ms="1170" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Kelly]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDeleteUserByDDT -->
+        <test-method signature="validateDeleteUserByDDT(java.lang.String)[pri:2, instance:api.test.DataDrivenTest@4b23c30a]" started-at="2025-09-04T23:26:11 IST" name="validateDeleteUserByDDT" data-provider="UserNames" finished-at="2025-09-04T23:26:12 IST" duration-ms="1152" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mayu]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDeleteUserByDDT -->
+      </class> <!-- api.test.DataDrivenTest -->
+      <class name="api.test.CreateUserTest">
+        <test-method is-config="true" signature="userDataSetUp()[pri:0, instance:api.test.CreateUserTest@4b41dd5c]" started-at="2025-09-04T23:25:49 IST" name="userDataSetUp" finished-at="2025-09-04T23:25:49 IST" duration-ms="523" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userDataSetUp -->
+        <test-method signature="validateCreateUserAPI()[pri:1, instance:api.test.CreateUserTest@4b41dd5c]" started-at="2025-09-04T23:25:50 IST" name="validateCreateUserAPI" finished-at="2025-09-04T23:25:55 IST" duration-ms="5576" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateCreateUserAPI -->
+      </class> <!-- api.test.CreateUserTest -->
+      <class name="api.test.UpdateUserTest">
+        <test-method signature="validateUpdateUserAPI()[pri:3, instance:api.test.UpdateUserTest@1603cd68]" started-at="2025-09-04T23:25:57 IST" name="validateUpdateUserAPI" finished-at="2025-09-04T23:25:58 IST" duration-ms="1230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateUpdateUserAPI -->
+      </class> <!-- api.test.UpdateUserTest -->
+      <class name="api.test.DeleteUserTest">
+        <test-method signature="validateDeleteUserAPI()[pri:4, instance:api.test.DeleteUserTest@9ebe38b]" started-at="2025-09-04T23:25:58 IST" name="validateDeleteUserAPI" finished-at="2025-09-04T23:25:59 IST" duration-ms="1181" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [200] but found [404]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [200] but found [404]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1431)
+at org.testng.Assert.assertEquals(Assert.java:1395)
+at org.testng.Assert.assertEquals(Assert.java:1441)
+at api.test.DeleteUserTest.validateDeleteUserAPI(DeleteUserTest.java:19)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateDeleteUserAPI -->
+        <test-method signature="validatedDeletedUserDetails()[pri:5, instance:api.test.DeleteUserTest@9ebe38b]" started-at="2025-09-04T23:25:59 IST" name="validatedDeletedUserDetails" finished-at="2025-09-04T23:26:00 IST" duration-ms="1168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validatedDeletedUserDetails -->
+      </class> <!-- api.test.DeleteUserTest -->
+    </test> <!-- CRUD Operation -->
+  </suite> <!-- API FW -->
+</testng-results>
